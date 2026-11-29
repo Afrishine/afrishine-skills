@@ -11,11 +11,11 @@
     },
     {
       "source": "/",
-      "destination": "https://afrishinegithubio.vercel.app/?mode=academy"
+      "destination": "https://afrishine.vercel.app/?mode=academy"
     },
     {
       "source": "/:path*",
-      "destination": "https://afrishinegithubio.vercel.app/:path*"
+      "destination": "https://afrishine.vercel.app/:path*"
     }
   ]
 }
